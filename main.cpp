@@ -33,20 +33,41 @@ void sum_evens() {
     (void)acc;
 }
 
+void digit_sum() {
+    int n = 9081;
+    int total = 0;
+    while (n > 0) {
+        total += n % 10;
+        n /= 10;
+    }
+    (void)total;
+}
+
+void count_spaces() {
+    std::string text = "a b  c   d";
+    int spaces = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        if (text[i] == ' ') spaces += 1;
+    }
+    (void)spaces;
+}
+
 extern "C" int gentle_prism();
-extern "C" void amber_delta();
-extern "C" void lucid_crescent();
-extern "C" void serene_summit();
-extern "C" void noble_delta();
+extern "C" void vivid_spruce();
+extern "C" void sable_maple();
+extern "C" void quiet_marble();
+extern "C" void amber_haven();
 
 int main() {
     balanced_sum();
     vector_max();
     sum_range();
     sum_evens();
-    amber_delta();
-    lucid_crescent();
-    serene_summit();
-    noble_delta();
+    digit_sum();
+    count_spaces();
+    vivid_spruce();
+    sable_maple();
+    quiet_marble();
+    amber_haven();
     return gentle_prism();
 }
