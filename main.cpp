@@ -52,11 +52,23 @@ void count_spaces() {
     (void)spaces;
 }
 
+void double_value() {
+    int x = 21;
+    int doubled = x * 2;
+    (void)doubled;
+}
+
+void average_values() {
+    int values[3] = {12, 18, 24};
+    int total = values[0] + values[1] + values[2];
+    int average = total / 3;
+    (void)average;
+}
+
 extern "C" int gentle_prism();
-extern "C" void vivid_spruce();
-extern "C" void sable_maple();
-extern "C" void quiet_marble();
-extern "C" void amber_haven();
+extern "C" void quiet_grove();
+extern "C" void frost_haven();
+extern "C" void vivid_willow();
 
 int main() {
     balanced_sum();
@@ -65,9 +77,10 @@ int main() {
     sum_evens();
     digit_sum();
     count_spaces();
-    vivid_spruce();
-    sable_maple();
-    quiet_marble();
-    amber_haven();
+    double_value();
+    average_values();
+    quiet_grove();
+    frost_haven();
+    vivid_willow();
     return gentle_prism();
 }
